@@ -318,6 +318,8 @@ app.get('/api/infographics', (req, res) => {
       title: String(g.title || ''),
       topic: String(g.topic || ''),
       url: '/img/infographics/' + String(g.file || g.filename || ''),
+      description: String(g.description || ''),
+      alt: String(g.alt || ''),
     })));
   } catch (e) {
     console.warn('infographics.json missing or invalid:', e.message);

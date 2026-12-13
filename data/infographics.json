@@ -1077,151 +1077,211 @@
   {
     "file": "schizophrenia-notes-p01.jpg",
     "title": "Schizophrenia Notes - Page 1",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page introduces schizophrenia as a severe mental disorder that affects thinking, emotions, perception and behavior, usually beginning in late adolescence or early adulthood. It gives the DSM-5-TR definition of schizophrenia as a psychotic disorder with disturbances in thought processes, perception, emotional responsiveness and behavior, with a brain diagram and a mental function wheel linking thoughts, perception, emotions and behavior.",
+    "alt": "Schizophrenia introduction and DSM-5-TR definition infographic"
   },
   {
     "file": "schizophrenia-notes-p02.jpg",
     "title": "Schizophrenia Notes - Page 2",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page lists the DSM-5-TR diagnostic criteria A to F for schizophrenia: at least two symptoms for one month including delusions, hallucinations or disorganized speech (Criterion A), marked decline in functioning (B), signs lasting at least six months (C), and ruling out schizoaffective and mood disorders, substances and medical conditions (D, E, F). It includes a criteria tree and a diagnosis flowchart from symptoms to impairment, duration and rule-outs.",
+    "alt": "Schizophrenia DSM-5-TR diagnosis criteria infographic"
   },
   {
     "file": "schizophrenia-notes-p03.jpg",
     "title": "Schizophrenia Notes - Page 3",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page defines delusions as fixed false beliefs that remain despite clear evidence against them, and lists five types: persecutory, grandiose, referential, somatic and erotomanic. It shows a mind map of the five types and a process flow from false belief to strong conviction, rejecting evidence and delusion.",
+    "alt": "Delusions in schizophrenia types infographic"
   },
   {
     "file": "schizophrenia-notes-p04.jpg",
     "title": "Schizophrenia Notes - Page 4",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page defines hallucinations as sensory experiences without external stimuli and lists five types: auditory, visual, tactile, olfactory and gustatory. It shows a classification diagram linking each type to hearing, seeing, touch, smell and taste, and a process flow from false perception to emotional reaction and behavioral response.",
+    "alt": "Hallucinations in schizophrenia types infographic"
   },
   {
     "file": "schizophrenia-notes-p05.jpg",
     "title": "Schizophrenia Notes - Page 5",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page covers positive symptoms of schizophrenia: delusions, hallucinations, disorganized speech and disorganized behavior, with disorganized speech broken into loose associations, derailment and incoherence, and disorganized behavior into unpredictable actions and difficulty with daily activities. A flowchart shows how added experiences alter thinking and perception and disrupt behavior.",
+    "alt": "Positive symptoms of schizophrenia infographic"
   },
   {
     "file": "schizophrenia-notes-p06.jpg",
     "title": "Schizophrenia Notes - Page 6",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page covers negative symptoms of schizophrenia, the Five A's: affective flattening (reduced emotional expression), alogia (poverty of speech), avolition (lack of motivation), anhedonia (inability to feel pleasure) and asociality (social withdrawal). A tree diagram and a loss-of-normal-function chart show each normal function and what is reduced or lost.",
+    "alt": "Negative symptoms of schizophrenia Five A's infographic"
   },
   {
     "file": "schizophrenia-notes-p07.jpg",
     "title": "Schizophrenia Notes - Page 7",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page covers cognitive symptoms of schizophrenia: poor attention, reduced concentration, memory difficulties, executive function deficits, poor decision making and difficulty solving problems. A thinking process chart shows input, attention, working memory, decision and output, with working memory noted as impaired in schizophrenia.",
+    "alt": "Cognitive symptoms of schizophrenia infographic"
   },
   {
     "file": "schizophrenia-notes-p08.jpg",
     "title": "Schizophrenia Notes - Page 8",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page explains the etiology and causes of schizophrenia in three groups: biological factors (genetics, dopamine imbalance, glutamate abnormalities, brain structure changes), psychological factors (cognitive vulnerability, stress sensitivity) and environmental factors (prenatal complications, childhood adversity, urban living, substance misuse). A dopamine pathway diagram shows high dopamine in the mesolimbic pathway linked to positive symptoms and low dopamine in the mesocortical pathway linked to negative symptoms.",
+    "alt": "Schizophrenia etiology and causes infographic"
   },
   {
     "file": "schizophrenia-notes-p09.jpg",
     "title": "Schizophrenia Notes - Page 9",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page lists risk factors for schizophrenia: family history, prenatal infections, birth complications, cannabis misuse, chronic stress and social isolation. It also lists complications: social withdrawal, unemployment, relationship difficulties, poor self-care and physical health problems, with a flowchart showing how lasting symptoms lead to withdrawal, unemployment and poor self-care.",
+    "alt": "Schizophrenia risk factors and complications infographic"
   },
   {
     "file": "schizophrenia-notes-p10.jpg",
     "title": "Schizophrenia Notes - Page 10",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page covers treatment of schizophrenia: first-generation antipsychotics (haloperidol, chlorpromazine) and second-generation antipsychotics (risperidone, olanzapine, quetiapine, clozapine, aripiprazole), plus psychological therapies including cognitive behavioral therapy, family therapy, social skills training and psychoeducation. A treatment pyramid layers medication, therapy and rehabilitation, and a recovery pathway runs from diagnosis to medication, therapy and recovery.",
+    "alt": "Schizophrenia treatment antipsychotics and therapies infographic"
   },
   {
     "file": "schizophrenia-notes-p11.jpg",
     "title": "Schizophrenia Notes - Page 11",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This page covers nursing management of schizophrenia: assessment of hallucinations, delusions, functioning and medication adherence; interventions such as establishing trust, maintaining safety, encouraging medication adherence, promoting self-care and supporting communication; and patient and family education on medication awareness, relapse prevention, stress management and early warning signs. It includes the nursing process flow from assessment to planning, intervention and evaluation.",
+    "alt": "Schizophrenia nursing management infographic"
   },
   {
     "file": "schizophrenia-notes-p12.jpg",
     "title": "Schizophrenia Notes - Page 12",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "This final page is a quick review of the whole topic, summarizing definition, DSM-5-TR criteria, delusions, hallucinations, positive, negative and cognitive symptoms, causes, risk factors, treatment and nursing management. It includes a comparison table of positive versus negative symptoms, a complete mind map of schizophrenia, and a care pathway from symptoms through assessment, diagnosis, treatment and recovery support.",
+    "alt": "Schizophrenia quick review summary infographic"
   },
   {
     "file": "bipolar-notes-p01.jpg",
     "title": "Bipolar Notes - Page 1",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Introduces Bipolar and Related Disorders (DSM-5-TR) as a group of mood disorders with extreme mood swings between two opposite poles: the high pole is mania or hypomania and the low pole is depression. It explains that episodes change energy, activity, sleep and daily functioning, last days to months, and that DSM-5-TR lists 7 types, from Bipolar I to Unspecified.",
+    "alt": "Bipolar and related disorders introduction infographic"
   },
   {
     "file": "bipolar-notes-p02.jpg",
     "title": "Bipolar Notes - Page 2",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Explains mood episodes as distinct periods of changed mood and energy that affect feelings, thinking, sleep and behavior. It compares the three main episodes: a manic episode is extremely high mood lasting at least 1 week with marked impairment, a hypomanic episode is mildly high mood lasting at least 4 days with no impairment, and a depressive episode is very low mood or loss of interest lasting at least 2 weeks.",
+    "alt": "Understanding mood episodes infographic"
   },
   {
     "file": "bipolar-notes-p03.jpg",
     "title": "Bipolar Notes - Page 3",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Covers the DSM-5-TR criteria for a manic episode: a distinct period of elevated, expansive or irritable mood with increased energy and goal-directed activity lasting at least 1 week, plus 3 or more of 7 symptoms (4 if mood is only irritable), such as grandiosity, decreased need for sleep, more talkativeness, flight of ideas, distractibility, increased activity and risky behavior. It also requires marked impairment, hospitalization or psychotic features, and rules out substance or medical causes.",
+    "alt": "Bipolar disorder manic episode symptoms infographic"
   },
   {
     "file": "bipolar-notes-p04.jpg",
     "title": "Bipolar Notes - Page 4",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Covers the DSM-5-TR criteria for a hypomanic episode: elevated, expansive or irritable mood with increased energy lasting at least 4 days, plus 3 or more of the same 7 symptoms as mania, with a clear change noticed by others. Unlike mania, it causes no marked impairment, needs no hospitalization, and never has psychotic features.",
+    "alt": "Bipolar disorder hypomanic episode criteria infographic"
   },
   {
     "file": "bipolar-notes-p05.jpg",
     "title": "Bipolar Notes - Page 5",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Covers the DSM-5-TR criteria for a major depressive episode: 5 or more of 9 symptoms during the same 2-week period, nearly every day, including depressed mood or loss of interest or pleasure, plus weight or appetite change, sleep change, agitation or slowed movement, fatigue, worthlessness or guilt, poor concentration, and thoughts of death or suicide. The symptoms must cause distress and not come from a substance or illness.",
+    "alt": "Bipolar disorder major depressive episode symptoms infographic"
   },
   {
     "file": "bipolar-notes-p06.jpg",
     "title": "Bipolar Notes - Page 6",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Explains Bipolar I Disorder: one lifetime manic episode alone confirms the diagnosis, while depressive or hypomanic episodes are common but not required. Manic episodes involve high energy, grandiosity, risky acts and little sleep, psychotic features may occur, severity ranges from mild to severe, and hospitalization is often needed.",
+    "alt": "Bipolar I disorder diagnosis infographic"
   },
   {
     "file": "bipolar-notes-p07.jpg",
     "title": "Bipolar Notes - Page 7",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Explains Bipolar II Disorder: it requires at least one hypomanic episode and one major depressive episode, and never a manic episode — if mania occurs, the diagnosis becomes Bipolar I. Depression is usually the dominant and most painful part, hypomania may feel productive and be missed, and the disorder is often misdiagnosed as major depression alone.",
+    "alt": "Bipolar II disorder diagnosis infographic"
   },
   {
     "file": "bipolar-notes-p08.jpg",
     "title": "Bipolar Notes - Page 8",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Explains Cyclothymic Disorder as chronic, mild bipolar-like mood swings lasting at least 2 years (1 year in children and teens), with many periods of hypomanic and depressive symptoms that never meet full criteria for mania or major depression. Symptoms cover at least half the time with no gap over 2 months, it begins in teens or early adulthood, and it can later develop into Bipolar I or Bipolar II.",
+    "alt": "Cyclothymic disorder diagnosis infographic"
   },
   {
     "file": "bipolar-notes-p09.jpg",
     "title": "Bipolar Notes - Page 9",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Covers the four other DSM-5-TR bipolar and related disorders: substance or medication-induced (for example stimulants, steroids or antidepressants), bipolar due to another medical condition (for example hyperthyroidism, multiple sclerosis, Cushing's disease, stroke or brain injury), Other Specified (real distress that just misses full criteria, such as 2-3 day hypomania with lifetime depression), and Unspecified (too little information, common in emergency settings).",
+    "alt": "Other bipolar and related disorders infographic"
   },
   {
     "file": "bipolar-notes-p10.jpg",
     "title": "Bipolar Notes - Page 10",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Explains the causes of bipolar disorders: biological factors including genetics and strong heredity, brain differences in the prefrontal cortex and amygdala, and neurotransmitter imbalance involving dopamine, serotonin and norepinephrine; plus psychological and environmental factors such as high stress sensitivity, poor coping, negative thinking, trauma, stressful life events, broken sleep, substance use and childhood adversity. It presents the stress-vulnerability model, where vulnerability plus stress leads to an episode.",
+    "alt": "Bipolar disorder etiology and causes infographic"
   },
   {
     "file": "bipolar-notes-p11.jpg",
     "title": "Bipolar Notes - Page 11",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Explains brain chemistry in bipolar disorder: neurotransmitters are chemical messengers between brain cells whose balance controls mood and energy. Dopamine is high in mania and low in depression, serotonin is low in depression and unstable across mood swings, and norepinephrine is high in mania and low in depression; medicines work by rebalancing these chemicals.",
+    "alt": "Neurotransmitters and bipolar disorder infographic"
   },
   {
     "file": "bipolar-notes-p12.jpg",
     "title": "Bipolar Notes - Page 12",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Covers treatment for bipolar disorders: medicines including mood stabilizers such as lithium, valproate and lamotrigine, and atypical antipsychotics such as quetiapine, olanzapine, risperidone and aripiprazole; plus psychotherapy including CBT, psychoeducation, family-focused therapy and IPSRT, which keeps daily routines and sleep stable.",
+    "alt": "Bipolar disorder treatment infographic"
   },
   {
     "file": "bipolar-notes-p13.jpg",
     "title": "Bipolar Notes - Page 13",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "Covers nursing management for bipolar disorder: assessment of mood symptoms, sleep, medication adherence and risk (suicide risk in depression, harm risk in mania), plus interventions including a calm safe environment, removing harmful objects, emotional support, involving the family, relapse prevention, and patient and family education on regular medicines, protected sleep, and avoiding alcohol and drugs.",
+    "alt": "Bipolar disorder nursing management infographic"
   },
   {
     "file": "bipolar-notes-p14.jpg",
     "title": "Bipolar Notes - Page 14",
-    "topic": "Clinical Psychology"
+    "topic": "Clinical Psychology",
+    "description": "A complete revision summary of all 14 pages: the 7 types in one line (Bipolar I, Bipolar II, Cyclothymic, Substance-Induced, Medical-Condition, Other Specified and Unspecified) with comparison tables for mania, hypomania and depression and for Bipolar I, Bipolar II and Cyclothymic disorder, plus a mind map and care pathway from assessment through diagnosis, treatment and management.",
+    "alt": "Bipolar and related disorders complete revision summary infographic"
   },
   {
     "file": "immune-system-notes-p01.jpg",
     "title": "Immune System Notes - Page 1",
-    "topic": "Health Psychology"
+    "topic": "Health Psychology",
+    "description": "Introduces the immune system as a network of organs, tissues, cells, and proteins that protects the body from germs such as bacteria, viruses, fungi, and parasites, and defines immunity as the body's ability to resist infection. It also explains the immune system and antigens, listing bacteria, viruses, fungi, pollen grains, dust particles, and transplanted organs as possible antigens, with examples including influenza, COVID-19, the common cold, pneumonia, tuberculosis, and malaria.",
+    "alt": "Immune system introduction, immunity and antigens notes"
   },
   {
     "file": "immune-system-notes-p02.jpg",
     "title": "Immune System Notes - Page 2",
-    "topic": "Health Psychology"
+    "topic": "Health Psychology",
+    "description": "Defines immunology as the study of the immune system and explains the types of immunity: innate immunity, present from birth, fast, non-specific, and without memory, and adaptive immunity, which develops after contact with a specific antigen, is specific, and has memory. It also covers active immunity, in which the body makes its own antibodies after infection or vaccination for long-lasting protection, with examples including asthma, HIV/AIDS, measles, chickenpox, mumps, polio, and tetanus.",
+    "alt": "Immunology, innate, adaptive and active immunity notes"
   },
   {
     "file": "immune-system-notes-p03.jpg",
     "title": "Immune System Notes - Page 3",
-    "topic": "Health Psychology"
+    "topic": "Health Psychology",
+    "description": "Explains passive immunity, in which antibodies come from another source and give immediate but short-term protection without long-term memory, and defines antigens as foreign substances that start an immune response and antibodies as special proteins that match and neutralize a specific antigen. It then introduces the organs of the immune system, covering bone marrow, which produces blood and immune cells, the thymus, where T lymphocytes mature, and the spleen, which filters blood, with related conditions including leukemia, DiGeorge syndrome, and splenomegaly.",
+    "alt": "Passive immunity, antigens, antibodies and immune system organs notes"
   },
   {
     "file": "immune-system-notes-p04.jpg",
     "title": "Immune System Notes - Page 4",
-    "topic": "Health Psychology"
+    "topic": "Health Psychology",
+    "description": "Continues the organs of the immune system with lymph nodes, which filter lymph and trap germs, and tonsils and lymphoid tissues, which guard the mouth and throat entry points, then lists the functions of the immune system, including protection from infection, removing germs and damaged cells, and supporting healing. It also explains vaccination as a safe way to build protection and memory cells without causing the real disease, and how health psychology links stress, sleep, diet, and exercise to immunity, ending with a quick revision of the key terms.",
+    "alt": "Lymph nodes, immune system functions, vaccination and health psychology notes"
   }
 ]

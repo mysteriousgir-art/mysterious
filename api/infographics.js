@@ -23,6 +23,8 @@ module.exports = async function handler(req, res) {
         title: String(g.title || ''),
         topic: String(g.topic || ''),
         url,
+        description: String(g.description || ''),
+        alt: String(g.alt || ''),
       };
     }));
   } catch (e) {

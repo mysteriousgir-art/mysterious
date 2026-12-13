@@ -52,9 +52,11 @@ var galItems = [], galFilter = "All", galQuery = "", galShown = 24;
 var GAL_PAGE = 24;
 
 function galCard(g){
+  var alt = g.alt || g.title;
+  var desc = g.description ? "<small>" + esc(g.description) + "</small>" : "";
   return '<a href="' + esc(g.url) + '" target="_blank" rel="noopener">' +
-    '<img src="' + esc(g.url) + '" alt="' + esc(g.title) + '" loading="lazy" onerror="this.style.display=\'none\'">' +
-    '<div class="cap">' + esc(g.title) + "<small>" + esc(g.topic || "") + "</small></div></a>";
+    '<img src="' + esc(g.url) + '" alt="' + esc(alt) + '" loading="lazy" onerror="this.style.display=\'none\'">' +
+    '<div class="cap">' + esc(g.title) + "<small>" + esc(g.topic || "") + "</small>" + desc + "</div></a>";
 }
 function filtered(){
   return galItems.filter(function(g){
